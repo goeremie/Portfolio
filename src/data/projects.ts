@@ -22,6 +22,7 @@ export type Project = {
   repoUrl?: string;
   gameUrl?: string;
   gameInstructions?: string[];
+  availabilityNote?: string;
 };
 
 export const projects: Project[] = [
@@ -44,33 +45,34 @@ export const projects: Project[] = [
       'Organized menu items, product options, and gallery content',
       'Implemented customer-facing ordering and email confirmation functionality',
     ],
-    stack: ['React', 'Vite', 'Netlify', 'EmailJS', 'Responsive design'],
+    stack: ['React', 'Vite', 'Netlify', 'EmailJS'],
     image: sunbakedPreview,
     liveUrl: 'https://sunbakedpastries.netlify.app/',
   },
   {
-    slug: 'ai-training-quiz-builder',
-    number: '02',
-    title: 'AI Training Quiz Builder',
-    subtitle: 'AI-assisted quiz generation for learning and review',
-    category: 'Software',
-    year: '2025',
-    summary:
-      'An educational web application designed to help turn training and disaster-preparedness materials into practice quizzes.',
-    problem:
-      'Creating practice quizzes from training materials manually can be time-consuming, making it harder to produce and update learning activities.',
-    solution:
-      'Developed a web application concept that uses AI-assisted quiz generation alongside Firebase-powered user authentication and data services.',
-    contributions: [
-      'Developed the React user interface',
-      'Integrated Firebase authentication and data services',
-      'Connected the application workflow to AI-assisted quiz generation',
-      'Considered accessibility through voice-command interactions',
-      'Note: Due to privacy reasons from Innomergence the source code and website cannot be currently viewed'
-    ],
-    stack: ['React', 'TypeScript', 'Firebase', 'OpenAI'],
-    image: aiPreview,
-  },
+  slug: 'ai-training-quiz-builder',
+  number: '02',
+  title: 'AI Training Quiz Builder',
+  subtitle: 'AI-assisted quiz generation for learning and review',
+  category: 'Software',
+  year: '2025',
+  summary:
+    'An educational web application designed to help turn training and disaster-preparedness materials into practice quizzes.',
+  availabilityNote:
+    'Due to privacy restrictions from Innomergence, the source code and live website are currently unavailable for public viewing.',
+  problem:
+    'Creating practice quizzes from training materials manually can be time-consuming, making it harder to produce and update learning activities.',
+  solution:
+    'Developed a web application concept that uses AI-assisted quiz generation alongside Firebase-powered user authentication and data services.',
+  contributions: [
+    'Developed the React user interface',
+    'Integrated Firebase authentication and data services',
+    'Connected the application workflow to AI-assisted quiz generation',
+    'Considered accessibility through voice-command interactions',
+  ],
+  stack: ['React', 'Firebase', 'OpenAI GPT-4'],
+  image: aiPreview,
+},
   {
     slug: 'hire-horizon',
     number: '03',
@@ -181,6 +183,8 @@ export const projects: Project[] = [
   'CSS',
   'Kimi K3',
   'ElevenLabs',
+  'Typecast',
+  'Web Speech API',
   'Vercel',
 ],
   image: aliceTalesPreview,

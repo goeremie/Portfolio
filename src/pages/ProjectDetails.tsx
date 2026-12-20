@@ -30,6 +30,11 @@ export default function ProjectDetails() {
 
         <p className="case-subtitle">{project.subtitle}</p>
         <p className="case-summary">{project.summary}</p>
+        {project.availabilityNote && (
+  <p className="availability-note">
+    {project.availabilityNote}
+  </p>
+)}
       </header>
 
             {project.gameUrl ? (
