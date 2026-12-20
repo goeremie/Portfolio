@@ -3,6 +3,7 @@ import hireHorizonPreview from '../assets/HH.jpg';
 import sunbakedPreview from '../assets/SBP1.png';
 import TwoD from '../assets/2d.png';
 import ThreeD from '../assets/3d.png';
+import aliceTalesPreview from '../assets/AliceTales.jpeg';
 export type ProjectCategory = 'Software' | 'Client website' | 'Design' | 'Game';
 export type Project = {
   slug: string;
@@ -153,5 +154,36 @@ export const projects: Project[] = [
     'Avoid the creeps and survive for as long as possible.',
     'Note: This game uses keyboard controls and is not currently optimized for touchscreen devices.',
   ],
+},
+{
+  slug: 'alicetales',
+  number: '06',
+  title: 'AliceTales',
+  subtitle: 'An AI-powered educational storytelling game for children',
+  category: 'Game',
+  year: '2026',
+  summary:
+    'An interactive educational game for young children where AI-generated stories teach life lessons, introduce new vocabulary, and encourage children to practise speaking.',
+  problem:
+    'The project aimed to create an engaging and child-friendly educational experience that makes storytelling, language learning, and life lessons enjoyable for young children.',
+  solution:
+    'Contributed to the visual design and styling of the game, helping establish its overall aesthetic through carefully selected colours, themes, and interface elements that create an inviting and cohesive experience for young children.',
+  contributions: [
+    'Worked on the visual design and overall aesthetic of the game',
+    'Selected and refined colour palettes and visual themes',
+    'Contributed to the styling and appearance of the user interface',
+    'Helped create a child-friendly and visually engaging experience',
+    'Collaborated with team members to maintain a consistent visual direction',
+  ],
+  stack: [
+  'Next.js',
+  'React',
+  'CSS',
+  'Kimi K3',
+  'ElevenLabs',
+  'Vercel',
+],
+  image: aliceTalesPreview,
+  liveUrl: 'https://alicetales.vercel.app/',
 },
 ];
